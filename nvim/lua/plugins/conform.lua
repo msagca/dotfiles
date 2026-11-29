@@ -1,6 +1,7 @@
 local conform = require 'conform'
 conform.setup {
-  format_after_save = { lsp_format = 'fallback' },
+  default_format_opts = { lsp_format = 'fallback' },
+  format_after_save = true,
   formatters = {
     black = { args = function(_, ctx) return { '--stdin-filename', (ctx.filename:gsub('%.ipynb$', '.py')), '--quiet', '-' } end },
     shaderlab_ls = {
@@ -9,7 +10,6 @@ conform.setup {
     },
   },
   formatters_by_ft = {
-    bash = { 'shfmt' },
     c = { 'clang-format' },
     cmake = { 'gersemi' },
     cpp = { 'clang-format' },
@@ -39,4 +39,4 @@ conform.setup {
     yaml = { 'yamlfmt', 'prettier', stop_after_first = true },
   },
 }
-vim.keymap.set('n', '<leader>F', function() conform.format { async = true, lsp_format = 'fallback' } end, { desc = 'Format buffer' })
+vim.keymap.set('n', '<leader>F', function() conform.format { async = true } end, { desc = 'Format buffer' })
