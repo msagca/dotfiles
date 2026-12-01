@@ -60,8 +60,7 @@ Add-Line 'command -v oh-my-posh >/dev/null && eval "$(oh-my-posh init bash --con
 $pwsh = Get-Command pwsh -ErrorAction SilentlyContinue
 if ($pwsh) {
     $pwshProfile = (& $pwsh.Source -NoProfile -Command '$PROFILE').Trim()
-    Add-Line '$env:VIRTUAL_ENV_DISABLE_PROMPT = 1' $pwshProfile
-    Add-Line 'if (Get-Command oh-my-posh -ErrorAction SilentlyContinue) { oh-my-posh init pwsh --config "$HOME/.config/oh-my-posh/msagca.omp.json" | Invoke-Expression }' $pwshProfile
+    Add-Line ". '$(Join-Path $dotDir 'powershell\profile.ps1')'" $pwshProfile
 
     $themeSync = Join-Path $env:APPDATA 'alacritty\theme-sync.ps1'
     & $pwsh.Source -NoProfile -ExecutionPolicy Bypass -File $themeSync -Once
