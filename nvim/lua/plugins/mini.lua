@@ -59,7 +59,7 @@ pick.setup {
 vim.keymap.set('n', '<leader>D', diff.toggle_overlay, { desc = 'Toggle diff overlay' })
 vim.keymap.set('n', '<leader>G', extra.pickers.git_hunks, { desc = 'Pick from Git hunks' })
 vim.keymap.set('n', '<leader>b', pick.builtin.buffers, { desc = 'Pick from buffers' })
-vim.keymap.set('n', '<leader>d', extra.pickers.diagnostic, { desc = 'Pick from diagnostics' })
+vim.keymap.set('n', '<leader>e', extra.pickers.diagnostic, { desc = 'Pick from diagnostics' })
 vim.keymap.set('n', '<leader>f', pick.builtin.files, { desc = 'Pick from files' })
 vim.keymap.set('n', '<leader>g', pick.builtin.grep, { desc = 'Pick from pattern match' })
 vim.keymap.set('n', '<leader>h', pick.builtin.help, { desc = 'Pick from help tags' })
