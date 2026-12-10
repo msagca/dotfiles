@@ -1,3 +1,4 @@
+vim.g.loaded_nvim_dir_plugin = 1
 require('oil').setup {
   use_default_keymaps = false,
   view_options = { show_hidden = true },

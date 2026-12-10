@@ -1,10 +1,10 @@
 local group = vim.api.nvim_create_augroup('user', { clear = true })
-vim.api.nvim_create_autocmd('TextYankPost', { group = group, callback = function() vim.hl.on_yank() end })
+vim.api.nvim_create_autocmd('TextYankPost', { group = group, callback = function() vim.hl.hl_op() end })
 vim.api.nvim_create_autocmd('LspAttach', {
   group = group,
   callback = function(args)
-    vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { buffer = args.buf, desc = 'Go to declaration' })
-    vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { buffer = args.buf, desc = 'Go to definition' })
+    vim.keymap.set('n', 'gD', vim.lsp.buf.declaration, { buf = args.buf, desc = 'Go to declaration' })
+    vim.keymap.set('n', 'gd', vim.lsp.buf.definition, { buf = args.buf, desc = 'Go to definition' })
   end,
 })
 local function update_tabline()
