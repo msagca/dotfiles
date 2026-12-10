@@ -2,6 +2,7 @@
 .vs/
 .vscode/
 !*.omp.json
+!nvim/nvim-pack-lock.json
 alacritty/themes/current.toml
 nushell/history.*
 nushell/plugin.msgpackz
