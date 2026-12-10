@@ -46,7 +46,6 @@ require('mason-tool-installer').setup {
     'prettier',
     'shfmt',
     -- 'sqruff',
-    'stylua',
     'tex-fmt',
     'yamlfmt',
   },

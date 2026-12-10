@@ -1,0 +1,11 @@
+[*.lua]
+align_array_table = false
+align_continuous_assign_statement = false
+align_continuous_rect_table_field = false
+call_arg_parentheses = keep
+end_of_line = lf
+indent_size = 2
+indent_style = space
+line_space_after_function_statement = keep
+max_line_length = 160
+quote_style = single

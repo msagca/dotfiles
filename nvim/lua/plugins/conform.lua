@@ -22,7 +22,6 @@ conform.setup {
     json = { 'prettier' },
     jsonc = { 'prettier' },
     -- kotlin = { 'ktfmt' },
-    lua = { 'stylua' },
     markdown = { 'prettier' },
     python = { 'black' },
     -- rust = { 'rustfmt' },
